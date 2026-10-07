@@ -4,6 +4,8 @@ import type { SiteContent } from "@/types/content";
 // width/height das imagens: ajustar às dimensões reais quando os arquivos chegarem em public/images/.
 export const site: SiteContent = {
   url: "https://vagnerzezo.vercel.app",
+  gaId: "G-W2VV7N7PR4",
+  clarityId: "yu6viyaeek",
   name: { first: "Vagner", last: "Zezo" },
   role: "Desenvolvedor Front-end",
   description:

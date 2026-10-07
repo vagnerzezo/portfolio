@@ -31,6 +31,10 @@ export interface HighlightedText {
 export interface SiteContent {
   /** URL de produção, sem barra no final. Base do metadata, sitemap e JSON-LD. */
   url: string;
+  /** ID de medição do Google Analytics 4 (G-XXXX). É público: vai no HTML de qualquer jeito. */
+  gaId: string;
+  /** ID do projeto no Microsoft Clarity. Também é público. */
+  clarityId: string;
   name: { first: string; last: string };
   role: string;
   /** Usada na meta description. */
