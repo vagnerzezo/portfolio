@@ -9,19 +9,8 @@ import { Projects } from "@/components/sections/Projects";
 import { Services } from "@/components/sections/Services";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { TechMarquee } from "@/components/sections/TechMarquee";
-import { site } from "@/content/site";
-
-// Dados estruturados (schema.org/Person) para o Google entender de quem é o site.
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: `${site.name.first} ${site.name.last}`,
-  jobTitle: site.role,
-  url: site.url,
-  image: `${site.url}${site.avatar.src}`,
-  knowsAbout: site.tech,
-  sameAs: site.contact.socials.map((social) => social.href).filter((href) => href.startsWith("http") && !href.includes("[PLACEHOLDER]")),
-};
+import { JsonLd } from "@/components/ui/JsonLd";
+import { homeJsonLd } from "@/lib/structured-data";
 
 export default function Home() {
   return (
@@ -40,11 +29,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-      <script
-        type="application/ld+json"
-        // JSON.stringify não escapa "<"; o replace impede que um texto do conteúdo feche a tag <script>.
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={homeJsonLd()} />
     </>
   );
 }

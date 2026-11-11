@@ -4,6 +4,7 @@ import { ProjectCase, ProjectOpenButton } from "@/components/projects/ProjectCas
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { TagList } from "@/components/ui/Tag";
 import { projects } from "@/content/projects";
+import { projectPath } from "@/lib/structured-data";
 import type { Project } from "@/types/content";
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
@@ -46,14 +47,15 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     </>
   );
 
-  // O card inteiro abre o modal do case; o link do site fica no modal ("Visitar projeto ↗").
+  // O card inteiro abre o modal do case (e, sem JS, leva à página /projetos/<slug>);
+  // o link do site fica no modal ("Visitar projeto ↗").
   return (
     <li
       data-cursor="Ver case"
       className="group/card relative group-data-horizontal:w-[min(82vw,calc((100svh_-_30rem)_*_1.6))] group-data-horizontal:shrink-0 md:group-data-horizontal:w-[min(62vw,calc((100svh_-_24rem)_*_1.6))] lg:group-data-horizontal:w-[min(42vw,720px,calc((100svh_-_26rem)_*_1.6))]"
     >
       <article className="flex h-full flex-col">{body}</article>
-      <ProjectOpenButton index={index} name={project.name} />
+      <ProjectOpenButton index={index} name={project.name} href={projectPath(project)} />
     </li>
   );
 }

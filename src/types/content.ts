@@ -31,6 +31,12 @@ export interface HighlightedText {
 export interface SiteContent {
   /** URL de produção, sem barra no final. Base do metadata, sitemap e JSON-LD. */
   url: string;
+  /**
+   * Data (AAAA-MM-DD) da última mudança relevante de conteúdo. Vira o `lastmod` do sitemap:
+   * com `new Date()` a data mudava a cada requisição e o Google passa a ignorar o campo.
+   * Atualize ao mexer em textos, projetos ou experiência.
+   */
+  updatedAt: string;
   /** ID de medição do Google Analytics 4 (G-XXXX). É público: vai no HTML de qualquer jeito. */
   gaId: string;
   /** ID do projeto no Microsoft Clarity. Também é público. */

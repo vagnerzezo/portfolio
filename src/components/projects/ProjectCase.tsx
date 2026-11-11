@@ -2,9 +2,11 @@
 
 import { useLenis } from "lenis/react";
 import Image from "next/image";
+import Link from "next/link";
 import { createContext, useContext, useId, useRef, useState, type PointerEvent, type ReactNode } from "react";
 import { TagList } from "@/components/ui/Tag";
 import { Flip, gsap, MEDIA, useGSAP } from "@/lib/gsap";
+import { projectPath } from "@/lib/structured-data";
 import type { Project } from "@/types/content";
 
 type OpenCase = (index: number, trigger: HTMLElement) => void;
@@ -316,6 +318,23 @@ export function ProjectCase({ projects, children }: { projects: Project[]; child
                   ))}
 
                   <TagList tags={project.tags} className="mt-8" />
+
+                  {/* O case também tem página própria (/projetos/<slug>), com URL para compartilhar.
+                      A navegação desmonta o modal sem passar pelo finishClose, então o scroll é
+                      destravado aqui; senão a página seguinte abriria com overflow: hidden. */}
+                  <Link
+                    href={projectPath(project)}
+                    onClick={() => {
+                      lockPageScroll(false);
+                      lenis?.start();
+                    }}
+                    className="group mt-6 inline-flex min-h-11 items-center gap-2 font-mono text-xs tracking-[0.08em] text-bone uppercase underline-offset-4 hover:underline"
+                  >
+                    Abrir página do case
+                    <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-0.5 motion-reduce:transition-none">
+                      →
+                    </span>
+                  </Link>
                 </div>
 
                 <footer
@@ -341,21 +360,31 @@ export function ProjectCase({ projects, children }: { projects: Project[]; child
   );
 }
 
-/** Botão invisível que cobre o card inteiro e abre o case (o card em si continua Server Component). */
-export function ProjectOpenButton({ index, name }: { index: number; name: string }) {
+/*
+ * Link invisível que cobre o card inteiro. Com JavaScript, o clique abre o modal do case; sem
+ * JavaScript (e para o Googlebot), é um link normal para /projetos/<slug>. É esse href no HTML do
+ * servidor que liga a home às páginas de case: um <button> não dava aos buscadores nenhum caminho
+ * até elas. Ctrl/Cmd/Shift + clique e clique do meio seguem o link (abrem a página em outra aba).
+ */
+export function ProjectOpenButton({ index, name, href }: { index: number; name: string; href: string }) {
   const open = useContext(OpenCaseContext);
   if (!open) throw new Error("ProjectOpenButton precisa estar dentro de <ProjectCase>");
 
   return (
-    <button
-      type="button"
+    <Link
+      href={href}
+      // Sem prefetch: são 12 cards e a maioria das visitas abre o modal, não a página.
+      prefetch={false}
       data-case-open={index}
-      aria-haspopup="dialog"
-      onClick={(event) => open(index, event.currentTarget)}
+      onClick={(event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        open(index, event.currentTarget);
+      }}
       className="absolute inset-0 z-10 cursor-pointer rounded-sm"
     >
       <span className="sr-only">Ver case: {name}</span>
-    </button>
+    </Link>
   );
 }
 

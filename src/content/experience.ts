@@ -7,7 +7,7 @@ export const experience: Experience[] = [
     start: "2025",
     end: null,
     role: "Front-end engineer",
-    company: "Milhas Plus ",
+    company: "Milhas Plus",
     description:
       "Desenvolvimento de plataformas internas de operação e gestão com Nuxt 3, Vue 3, React e TypeScript, integradas a APIs REST em FastAPI e Node.js. Construção de interfaces responsivas com Tailwind CSS e HeroUI, incluindo dashboards, filtros avançados, formulários dinâmicos e fluxos operacionais. Atuação na evolução do Design System com componentes padronizados e utilitários reutilizáveis, otimização de performance no front-end e apoio na melhoria de consultas no backend. Responsável também por refatoração, correção de bugs, aumento da cobertura de testes, code reviews e resolução de conflitos de merge. Contribuí com os módulos Hub do Emissor, Quadro Operacional, Financeiro, Eventos, Templates de Formulário, Dashboard e Gestão de Contas.",
     tags: ["Nuxt.js", "TypeScript", "React", "Next.js", "IA", "Python"],
