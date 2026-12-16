@@ -25,7 +25,7 @@ export function About() {
           />
         </ClipReveal>
 
-        <ScrollWordReveal className="self-center font-display text-[clamp(1.75rem,3.2vw,3.25rem)] leading-[1.12] text-bone lg:col-span-7">
+        <ScrollWordReveal className="self-center font-display text-[clamp(1.75rem,3vw,3.25rem)] leading-[1.12] text-bone lg:col-span-7">
           {text.before}
           <em className="text-accent-text">{text.highlight}</em>
           {text.after}

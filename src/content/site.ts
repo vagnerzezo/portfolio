@@ -38,9 +38,9 @@ export const site: SiteContent = {
     },
     text: {
       before: "Me chamo Vagner Zezo, sou ",
-      highlight: "front-end engineer com mais de 7 anos de experiência",
+      highlight: "full Stack com mais de 5 anos de experiência em aplicações web",
       after:
-        " no desenvolvimento de aplicações web e e-commerce. Especialista em React, Next.js, Vue.js, Nuxt.js e TypeScript, com foco em arquitetura front-end, performance, SEO e experiência do usuário. Experiência em liderança técnica, integrações e entrega de soluções escaláveis alinhadas aos objetivos de negócio.",
+        " ,plataformas internas e ecommerce. Especialista em Vue.js/Nuxt e React/Next.js com TypeScript, com back-end em Node.js e Python (FastAPI), APIs REST, PostgreSQL e Redis. Tech Lead de um time de 3 desenvolvedores, com foco em arquitetura front-end, Design Systems, performance e acessibilidade (ex.: Lighthouse de 66 para 98). Mais de 40 projetos de e-commerce entregues em VTEX, Shopify, Linx Commerce, Nuvemshop e Headless Commerce. Uso agentes de IA e MCP no fluxo de desenvolvimento do time.",
     },
   },
   contact: {

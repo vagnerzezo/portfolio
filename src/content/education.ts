@@ -23,7 +23,6 @@ export const education: EducationContent = {
     { title: "Business Manager", provider: "Meta Blueprint", period: "2022 — 2023" },
     { title: "Governança de TI: gestão de demandas de serviços", provider: "Alura", period: "2022 — 2023" },
     { title: "JavaScript", provider: "Cod3r", period: "2022 — 2023" },
-    { title: "Métricas ROI, Marketing", provider: "ComSchool", period: "2018 — 2019" },
     { title: "Gestão de E-commerce", provider: "Senac Brasil", period: "2017 — 2018" },
   ],
 };

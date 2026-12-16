@@ -6,29 +6,20 @@ export const experience: Experience[] = [
   {
     start: "2025",
     end: null,
-    role: "Front-end engineer",
+    role: "Full-Stack",
     company: "Milhas Plus",
     description:
-      "Desenvolvimento de plataformas internas de operação e gestão com Nuxt 3, Vue 3, React e TypeScript, integradas a APIs REST em FastAPI e Node.js. Construção de interfaces responsivas com Tailwind CSS e HeroUI, incluindo dashboards, filtros avançados, formulários dinâmicos e fluxos operacionais. Atuação na evolução do Design System com componentes padronizados e utilitários reutilizáveis, otimização de performance no front-end e apoio na melhoria de consultas no backend. Responsável também por refatoração, correção de bugs, aumento da cobertura de testes, code reviews e resolução de conflitos de merge. Contribuí com os módulos Hub do Emissor, Quadro Operacional, Financeiro, Eventos, Templates de Formulário, Dashboard e Gestão de Contas.",
+      "Desenvolvimento de ponta a ponta de plataformas internas de operação e gestão, abrangendo modelagem de dados, interfaces, APIs e integrações. Modelei e automatizei fluxos operacionais com etapas, status e regras de transição, além de desenvolver dashboards, filtros avançados e formulários dinâmicos configuráveis por templates, reduzindo em aproximadamente 30% o tempo dedicado a tarefas manuais. Construí aplicações responsivas utilizando Nuxt 3, Vue 3, React, TypeScript, Tailwind CSS e HeroUI, atendendo mais de 60 usuários internos. Desenvolvi e mantive APIs REST com FastAPI e Node.js, implementando regras de negócio, validação de payloads com Pydantic, autenticação JWT, controle de acesso por perfil e integrações externas. Também otimizei consultas no PostgreSQL, implementei cache com Redis para dados de leitura frequente, refatorei código legado e ampliei a cobertura de testes com Vitest. Estruturei logs das APIs e monitorei métricas e erros em produção por meio de dashboards no Grafana, agilizando o diagnóstico e a resolução de incidentes. Atuei ainda na evolução dos módulos Hub do Emissor, Quadro Operacional, Financeiro, Eventos, Templates de Formulário, Dashboard e Gestão de Contas, padronizando as interfaces com o Design System interno.",
     tags: ["Nuxt.js", "TypeScript", "React", "Next.js", "IA", "Python"],
   },
   {
     start: "2024",
     end: null,
-    role: "Front-end engineer",
+    role: "Tech Lead Front-end",
     company: "Manux",
     description:
-      "Atuação em conjunto com o time de projetos no desenvolvimento de soluções de e-commerce utilizando a arquitetura Headless da Manux. Desenvolvimento de aplicações com Vue.js, Nuxt.js, TypeScript e JavaScript, priorizando performance, SEO, escalabilidade e experiência do usuário. Responsável pela criação de componentes reutilizáveis e interfaces escaláveis, com desenvolvimento client-side e server-side, integração com APIs e serviços de back-end, otimização de aplicações e garantia da qualidade por meio de testes e da adoção de boas práticas de engenharia de software. Participação ativa na implementação de desenvolvimento assistido por Inteligência Artificial, utilizando Skills, Rules e agentes inteligentes para acelerar entregas, elevar a qualidade do código, automatizar processos e apoiar decisões técnicas durante o ciclo de desenvolvimento.",
+      "Atuei em mais de 10 projetos de criação e otimização de lojas virtuais, com foco em performance, escalabilidade e experiência do usuário. Na loja WB, elevei as pontuações do Lighthouse Desktop de 66 para 98 em desempenho, de 69 para 96 em acessibilidade e de 92 para 100 em SEO. Liderei e mentorei 3 desenvolvedores, conduzindo code reviews, decisões arquiteturais e planejamento de entregas. Arquitetei aplicações escaláveis utilizando Vue.js, Nuxt.js e TypeScript, incluindo projetos de Headless Commerce integrados a APIs e serviços de back-end. Implementei estratégias de tracking com Google Tag Manager e GA4, configurando eventos personalizados para acompanhar a jornada de compra e analisar o comportamento dos usuários. Também monitorei erros em produção com Sentry, priorizando e corrigindo falhas que impactavam a conversão das lojas. Além disso, estruturei a utilização de agentes de IA no time, desenvolvendo Skills, Rules e MCP compartilhados para apoiar atividades de code review, refatoração e análise de código, padronizando e otimizando o fluxo de desenvolvimento.",
     tags: ["Vue.js", "Nuxt.js", "TypeScript", "Headless", "IA"],
-  },
-  {
-    start: "2024",
-    end: "2026",
-    role: "Front-end engineer",
-    company: "Agliardi.io",
-    description:
-      "Atuação no desenvolvimento, manutenção e customização de lojas virtuais em plataformas como Linx Commerce, Nuvemshop, Shopify e Uappi, criando experiências digitais otimizadas e alinhadas aos objetivos estratégicos do negócio. Experiência em projetos de Headless Commerce, desenvolvendo front-ends desacoplados com Vue.js 3, Nuxt.js e Tailwind CSS, com foco em performance, escalabilidade, flexibilidade e excelência na experiência do usuário. Responsável pelo desenvolvimento de integrações, implementação de funcionalidades estratégicas e configuração do Google Tag Manager (GTM), incluindo a criação de eventos personalizados, monitoramento da jornada do usuário e análise de métricas para otimização da conversão e da performance das aplicações.",
-    tags: ["Vue.js 3", "Nuxt.js", "Tailwind CSS", "Headless Commerce", "GTM"],
   },
   {
     start: "2022",
@@ -36,7 +27,7 @@ export const experience: Experience[] = [
     role: "Front-end engineer",
     company: "Agrada Digital.",
     description:
-      "Desenvolvimento de soluções para e-commerce com Vue.js, Nuxt.js, TypeScript e JavaScript, priorizando performance, escalabilidade e experiência do usuário. Atuação em projetos para plataformas líderes do mercado, incluindo Linx Commerce, Nuvemshop, Shopify e Uappi, entregando funcionalidades, integrações e otimizações que impulsionam resultados de negócio.",
+      "Atuei no suporte e na evolução contínua de mais de 30 lojas virtuais nas plataformas VTEX, Linx Commerce, Nuvemshop, Shopify e Uappi, desenvolvendo novas funcionalidades, componentes e correções. Trabalhei na otimização de performance e SEO técnico, aprimorando o carregamento de imagens e scripts, além de implementar melhorias nos Core Web Vitals. Desenvolvi layouts responsivos para lojas virtuais, incluindo homepages, vitrines, categorias e páginas de produtos, utilizando Vue.js, Nuxt.js e TypeScript, com foco em conversão e experiência mobile. Realizei customizações de checkout e componentes nativos da VTEX com JavaScript, CSS e scripts próprios. Também implementei carrosséis, banners e vitrines dinâmicas utilizando Swiper, adaptando componentes e temas às necessidades de diferentes plataformas de e-commerce.",
     tags: ["E-commerce", "SEO", "Performance", "Marketing", "GTM"],
   },
   {
